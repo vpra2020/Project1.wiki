@@ -1,16 +1,14 @@
 # Visualforce page(s)
 
-- Home Page
+- Home Page / Business Page
 - Purchase
 - Sustainability
-- Description - Our Products
 - Products
     - Product Details
 - Services
-- About Me
+- About Us
 - Policies
 - Contact
-- Business Page
 - Locations (Active - Inactive)
 - Current Contracts
 - Careers
