@@ -1,16 +1,17 @@
-### Visualforce page(s)
+## Visualforce page(s)
 
-- Home Page / Business Page
-- Purchase
-- Sustainability
-- Products
+- Style Page ***
+
+- Home Page (Name, goal, Introduction, Mission, Contact) _(Joseph)_
+- Business Page (Services, Prod. Details) _(Isaac)_
+- Services/Products _(John)_
     - Product Details
-- Services
-- About Us
+- Sustainability _(Vicky)_
+- About Us/Careers _(Vasanta)_
+
+### OPTIONAL:
 - Policies
-- Contact
 - Locations (Active - Inactive)
 - Current Contracts
-- Careers
 - Investors
-- Requests
+- Requests (Cases?)
