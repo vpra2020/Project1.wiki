@@ -1,3 +1,13 @@
+**9/9/2021:**
+
+Using a manifest for metadata uploading requires the items to be listed in the order of dependency, we've learned. 
+
+We are still stuck on sharing org metadata, and will try to use a package again probably if the manifest/manually isn't working.
+
+We've found and slightly played around with both the Digital Experience and Community Sites, trying to decide which one exactly to use.
+
+
+
 **9/8/2021:**
 
 Roadblock so far is pushing metadata to scratch playground orgs. Using manifests with vscode is giving all of us dependency errors, so we hope that going over manifests in lecture today will help with that.
