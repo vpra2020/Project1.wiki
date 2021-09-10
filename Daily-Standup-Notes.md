@@ -1,3 +1,9 @@
+**9/10/2021:**
+
+We all have org metadata uploaded now, and have got our community site running with the Build Your Own template successfuly; we're able to put visual force page components on it and view them online now.
+
+We plan to demo our pages and controllers to each other when we're done with them either by the end of today or Monday.
+
 **9/9/2021:**
 
 Using a manifest for metadata uploading requires the items to be listed in the order of dependency, we've learned. 
