@@ -9,8 +9,13 @@ Something to work on for us is to ask more questions to Jared either in lecture 
 We now have a nice set of kanban cards for the week ahead, thank you Isaac.
 
 
+
 9/13/2021 retro:
+
+
 Isaac-
+
+
     -Had issues with transferring meta data to org
     - Need to be more creative with Css styling 
     - Planning the VF page better and in the initial stage would be a good plan. 
@@ -19,6 +24,8 @@ Isaac-
 
 
 John -
+
+
     -Had issues with transferring meta data to org
     - Felt VF page was simple
     - Need to get the testing done.
@@ -26,6 +33,8 @@ John -
 
 
 Vasanta-
+
+
     -Had issues with transferring meta data to org
     -Planning and implementation of the Code went well
     - Had problem with some Css styling
@@ -35,6 +44,8 @@ Vasanta-
 
 
 Vicky-
+
+
     - Had issues with transferring meta data to org
     - Issues while preparing with admin exam, retaining and correlating the relationships was difficult.
     - Need a change of plan and have a different strategy in mind
@@ -43,6 +54,8 @@ Vicky-
 
 
 Joseph-
+
+
      -Had issues with transferring meta data to org
      - Trying to figure out how Visual force's  expression syntax interacts with Apex
        while trying to follow best practices 
