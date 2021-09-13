@@ -36,11 +36,11 @@ Vasanta-
 
 
     -Had issues with transferring meta data to org
-    -Planning and implementation of the Code went well
+    -Planning and implementation of the Code went well and started testing
     - Had problem with some Css styling
     - Didn't have any time to prepare for the tests
       and needs to come up with a strategy to catch up
-   - Making progress on testing the visual force page
+   
 
 
 Vicky-
